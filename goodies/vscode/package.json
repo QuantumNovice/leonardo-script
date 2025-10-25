@@ -1,0 +1,16 @@
+"contributes": {
+  "grammars": [
+    {
+      "language": "leonardo",
+      "scopeName": "source.leonardo",
+      "path": "./syntaxes/leonardo.tmLanguage.json"
+    }
+  ],
+  "languages": [
+    {
+      "id": "leonardo",
+      "aliases": ["Leonardo Script", "leonardo"],
+      "extensions": [".leo"]
+    }
+  ]
+}

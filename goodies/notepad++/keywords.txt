@@ -1,0 +1,2 @@
+let inc dec if endif for to endfor while endwhile print type key hotkey mouse wait
+run load store restore clear view list syntax examples info

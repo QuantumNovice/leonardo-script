@@ -1,0 +1,23 @@
+{
+  "name": "Leonardo Script",
+  "scopeName": "source.leonardo",
+  "fileTypes": ["leo"],
+  "patterns": [
+    {
+      "match": "\\b(let|inc|dec|if|endif|for|to|endfor|while|endwhile|print|type|key|hotkey|mouse|wait)\\b",
+      "name": "keyword.control.leonardo"
+    },
+    {
+      "match": "\\b(run|load|store|restore|clear|view|list|syntax|examples|info)\\b",
+      "name": "keyword.other.command.leonardo"
+    },
+    { "match": "\".*?\"", "name": "string.quoted.double.leonardo" },
+    { "match": "\\b[0-9]+\\b", "name": "constant.numeric.leonardo" },
+    { "match": "#.*$", "name": "comment.line.number-sign.leonardo" },
+    {
+      "match": "\\b(mouse|Keyboard|ENTER|CTRL|SHIFT|ALT|right|middle)\\b",
+      "name": "support.constant.leonardo"
+    }
+  ],
+  "uuid": "f7b41f14-9e34-43a0-b2b7-45ccfa777abc"
+}

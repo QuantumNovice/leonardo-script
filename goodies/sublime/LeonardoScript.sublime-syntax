@@ -1,0 +1,19 @@
+%YAML 1.2
+---
+name: Leonardo Script
+file_extensions:
+  - leo
+scope: source.leonardo
+
+contexts:
+  main:
+    - match: '\b(let|inc|dec|if|endif|for|to|endfor|while|endwhile|print|type|key|hotkey|mouse|wait)\b'
+      scope: keyword.control.leonardo
+    - match: '\b(run|load|store|restore|clear|view|list|syntax|examples|info)\b'
+      scope: keyword.other.command.leonardo
+    - match: '"[^"]*"'
+      scope: string.quoted.double.leonardo
+    - match: '\b[0-9]+\b'
+      scope: constant.numeric.leonardo
+    - match: "#.*$"
+      scope: comment.line.number-sign.leonardo
